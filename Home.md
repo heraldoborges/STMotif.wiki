@@ -166,13 +166,13 @@ rstmotifs[[1]]
 ## Plot a heatmap of the dataset and highlight the selected motifs from the list
 display_motifsDataset(dataset = STMotif::example_dataset, rstmotifs[c(1:4)],  5)
 ```
-<img src="man/stmotif1.png" width="40%" />
+<img src="https://raw.githubusercontent.com/heraldoborges/STMotif/master/man/stmotif1.png" width="40%" />
 
 ``` r
 ## Plot the selected spatial-time series with the selected motifs highlighted
 display_motifsSTSeries(dataset = STMotif::example_dataset,rstmotifs[c(1:4)],space = c(1:4,10:12))
 ```
-<img src="man/stmotif2.png" width="40%" />
+<img src="https://raw.githubusercontent.com/heraldoborges/STMotif/master/man/stmotif2.png" width="40%" />
 
 
 
